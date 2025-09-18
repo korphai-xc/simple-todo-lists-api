@@ -29,9 +29,6 @@ importers:
       express:
         specifier: ^5.1.0
         version: 5.1.0
-      typescript:
-        specifier: ^5.9.2
-        version: 5.9.2
     devDependencies:
       nodemon:
         specifier: ^3.1.10
@@ -39,6 +36,9 @@ importers:
       tsx:
         specifier: ^4.20.5
         version: 4.20.5
+      typescript:
+        specifier: ^5.9.2
+        version: 5.9.2
 
 packages:
 
